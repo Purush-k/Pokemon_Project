@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Pokédex</title>
+  <link rel="stylesheet" href="styling.css">
+</head>
+<body>
+  <header>
+    <h1>Simple Pokédex</h1>
+    <nav> 
+      <a href="#">Home</a>
+      <a href="#">Pokémon</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <aside>
+        <h3>Example Pokémon</h3>
+        <ul id="exampleList">
+          <li data-name="pikachu">Pikachu</li>
+          <li data-name="bulbasaur">Bulbasaur</li>
+          <li data-name="charmander">Charmander</li>
+          <li data-name="squirtle">Squirtle</li>
+          <li data-name="eevee">Eevee</li>
+        </ul>
+      </aside>
+    <form id="searchForm">
+      <input type="text" id="pokemonName" placeholder="Enter Pokémon name (pikachu)" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="result"></div>
+  </main>
+
+  <footer>
+    <p>Powered by <a href="https://pokeapi.co/" target="_blank">PokeAPI</a></p>
+  </footer>
+
+  <script src="first.js"></script>
+</body>
+</html>
